@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 94" role="img" aria-labelledby="title desc">
+<title id="title">Contact Vivek Dalvi — EMAIL</title>
+<desc id="desc">EMAIL: info@devcart-technologies.com</desc>
+<defs></defs>
+
+    <rect width="1000" height="94" rx="18" fill="#071A1D"/><rect x="1" y="1" width="998" height="92" rx="17" fill="none" stroke="#1D454A"/>
+    <rect x="20" y="17" width="60" height="60" rx="15" fill="#FFC66D" opacity=".15" stroke="#FFC66D"/>
+    <text x="50" y="56" text-anchor="middle" fill="#FFC66D" font-family="Arial,sans-serif" font-size="24" font-weight="700">@</text>
+    <text x="105" y="40" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="21" font-weight="800">EMAIL</text>
+    <text x="105" y="66" fill="#A4C1BE" font-family="monospace" font-size="15">info@devcart-technologies.com</text>
+    <text x="950" y="61" text-anchor="middle" fill="#FFC66D" font-family="Arial,sans-serif" font-size="34">›</text>
+    
+</svg>

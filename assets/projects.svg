@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 690" role="img" aria-labelledby="title desc">
+<title id="title">Projects by Vivek Dalvi</title>
+<desc id="desc">Selected DevCart, Audivo, DevCart Today, BolStack, and RTO Test Online projects.</desc>
+<defs></defs>
+<rect width="1000" height="690" rx="28" fill="#071A1D"/><rect x="1" y="1" width="998" height="688" rx="27" fill="none" stroke="#1D454A"/>
+<text x="60" y="62" fill="#42E3C1" font-family="monospace" font-size="13" letter-spacing="2.5">SELECTED BUILDS</text><text x="60" y="108" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="32" font-weight="800">Projects &amp; product work.</text>
+<g transform="translate(60 140)">
+      <rect width="420" height="164" rx="19" fill="#0C2529" stroke="#1D454A"/>
+      <rect x="18" y="18" width="43" height="31" rx="10" fill="#42E3C1" opacity=".15" stroke="#42E3C1"/>
+      <text x="39" y="39" text-anchor="middle" fill="#42E3C1" font-family="monospace" font-size="12" font-weight="700">01</text>
+      <text x="76" y="40" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="17" font-weight="800">DEVCART TECHNOLOGIES</text>
+      <path d="M20 66H400" stroke="#1D454A"/>
+      <text x="20" y="96" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">Websites, web apps, e-commerce</text>
+      <text x="20" y="119" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">and business-focused digital solutions.</text>
+      <text x="20" y="148" fill="#42E3C1" font-family="monospace" font-size="12">devcart-technologies.com</text>
+    </g><g transform="translate(520 140)">
+      <rect width="420" height="164" rx="19" fill="#0C2529" stroke="#1D454A"/>
+      <rect x="18" y="18" width="43" height="31" rx="10" fill="#B59BFF" opacity=".15" stroke="#B59BFF"/>
+      <text x="39" y="39" text-anchor="middle" fill="#B59BFF" font-family="monospace" font-size="12" font-weight="700">02</text>
+      <text x="76" y="40" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="17" font-weight="800">AUDIVO</text>
+      <path d="M20 66H400" stroke="#1D454A"/>
+      <text x="20" y="96" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">Native Android music player</text>
+      <text x="20" y="119" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">designed for offline, ad-free listening.</text>
+      <text x="20" y="148" fill="#B59BFF" font-family="monospace" font-size="12">Android · Kotlin</text>
+    </g><g transform="translate(60 330)">
+      <rect width="420" height="164" rx="19" fill="#0C2529" stroke="#1D454A"/>
+      <rect x="18" y="18" width="43" height="31" rx="10" fill="#FFC66D" opacity=".15" stroke="#FFC66D"/>
+      <text x="39" y="39" text-anchor="middle" fill="#FFC66D" font-family="monospace" font-size="12" font-weight="700">03</text>
+      <text x="76" y="40" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="17" font-weight="800">DEVCART TODAY</text>
+      <path d="M20 66H400" stroke="#1D454A"/>
+      <text x="20" y="96" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">Technology news and publishing</text>
+      <text x="20" y="119" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">with an automated content workflow.</text>
+      <text x="20" y="148" fill="#FFC66D" font-family="monospace" font-size="12">devcarttoday.com</text>
+    </g><g transform="translate(520 330)">
+      <rect width="420" height="164" rx="19" fill="#0C2529" stroke="#1D454A"/>
+      <rect x="18" y="18" width="43" height="31" rx="10" fill="#75B7FF" opacity=".15" stroke="#75B7FF"/>
+      <text x="39" y="39" text-anchor="middle" fill="#75B7FF" font-family="monospace" font-size="12" font-weight="700">04</text>
+      <text x="76" y="40" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="17" font-weight="800">BOLSTACK</text>
+      <path d="M20 66H400" stroke="#1D454A"/>
+      <text x="20" y="96" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">Developer-focused AI tooling</text>
+      <text x="20" y="119" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">and API platform experiments.</text>
+      <text x="20" y="148" fill="#75B7FF" font-family="monospace" font-size="12">bolstack.com</text>
+    </g><g transform="translate(60 520)">
+      <rect width="420" height="164" rx="19" fill="#0C2529" stroke="#1D454A"/>
+      <rect x="18" y="18" width="43" height="31" rx="10" fill="#42E3C1" opacity=".15" stroke="#42E3C1"/>
+      <text x="39" y="39" text-anchor="middle" fill="#42E3C1" font-family="monospace" font-size="12" font-weight="700">05</text>
+      <text x="76" y="40" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="17" font-weight="800">RTO TEST ONLINE</text>
+      <path d="M20 66H400" stroke="#1D454A"/>
+      <text x="20" y="96" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">RTO learning and test platform</text>
+      <text x="20" y="119" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">built for a client project.</text>
+      <text x="20" y="148" fill="#42E3C1" font-family="monospace" font-size="12">rtotestonline.com</text>
+    </g><text x="520" y="596" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="15">A mix of client work, personal products</text><text x="520" y="620" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="15">and ongoing developer tools.</text><text x="520" y="657" fill="#42E3C1" font-family="monospace" font-size="12">BUILD · LEARN · IMPROVE</text>
+</svg>

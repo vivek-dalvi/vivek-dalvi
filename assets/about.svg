@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 350" role="img" aria-labelledby="title desc">
+<title id="title">What Vivek builds</title>
+<desc id="desc">Three focus areas: web experiences, native Android apps, and AI integrations and automation.</desc>
+<defs></defs>
+<rect width="1000" height="350" rx="28" fill="#071A1D"/><rect x="1" y="1" width="998" height="348" rx="27" fill="none" stroke="#1D454A"/>
+<text x="64" y="66" fill="#42E3C1" font-family="monospace" font-size="13" letter-spacing="2.5">WHAT I WORK ON</text><text x="64" y="111" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="34" font-weight="800">From idea to working product.</text>
+<g transform="translate(64 145)">
+      <rect width="252" height="154" rx="18" fill="#0C2529" stroke="#1D454A"/>
+      <rect x="18" y="18" width="42" height="42" rx="12" fill="#42E3C1" opacity=".15" stroke="#42E3C1"/>
+      <text x="39" y="46" text-anchor="middle" fill="#42E3C1" font-family="Arial,sans-serif" font-size="17" font-weight="700">W</text>
+      <text x="75" y="32" fill="#A4C1BE" font-family="monospace" font-size="12">01 / FOCUS</text>
+      <text x="75" y="52" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="15" font-weight="700">WEB EXPERIENCES</text>
+      <text x="20" y="100" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">Business websites, web apps,</text>
+      <text x="20" y="123" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">e-commerce and responsive UI.</text>
+    </g><g transform="translate(374 145)">
+      <rect width="252" height="154" rx="18" fill="#0C2529" stroke="#1D454A"/>
+      <rect x="18" y="18" width="42" height="42" rx="12" fill="#B59BFF" opacity=".15" stroke="#B59BFF"/>
+      <text x="39" y="46" text-anchor="middle" fill="#B59BFF" font-family="Arial,sans-serif" font-size="17" font-weight="700">A</text>
+      <text x="75" y="32" fill="#A4C1BE" font-family="monospace" font-size="12">02 / FOCUS</text>
+      <text x="75" y="52" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="15" font-weight="700">ANDROID APPS</text>
+      <text x="20" y="100" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">Native Android development</text>
+      <text x="20" y="123" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">with practical offline-first ideas.</text>
+    </g><g transform="translate(684 145)">
+      <rect width="252" height="154" rx="18" fill="#0C2529" stroke="#1D454A"/>
+      <rect x="18" y="18" width="42" height="42" rx="12" fill="#FFC66D" opacity=".15" stroke="#FFC66D"/>
+      <text x="39" y="46" text-anchor="middle" fill="#FFC66D" font-family="Arial,sans-serif" font-size="17" font-weight="700">AI</text>
+      <text x="75" y="32" fill="#A4C1BE" font-family="monospace" font-size="12">03 / FOCUS</text>
+      <text x="75" y="52" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="15" font-weight="700">AI &amp; AUTOMATION</text>
+      <text x="20" y="100" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">AI integrations, APIs and</text>
+      <text x="20" y="123" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">workflow automation tools.</text>
+    </g>
+</svg>
