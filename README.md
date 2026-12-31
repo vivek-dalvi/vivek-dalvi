@@ -1,6 +1,8 @@
 <div align="center">
 
-<p><img src="https://i.ibb.co/1fGtwtsh/devcart-technologies-logo.jpg" alt="DevCart Technologies logo" width="190" /></p>
+<a href="https://devcart-technologies.com" title="DevCart Technologies"><img src="./assets/logo.svg" alt="DevCart Technologies logo" width="156" /></a>
+
+<br /><br />
 
 <a href="https://devcart-technologies.com" title="Visit DevCart Technologies"><img src="./assets/hero.svg" width="100%" alt="Vivek Dalvi — Founder and Full-Stack Developer at DevCart Technologies" /></a>
 
@@ -145,7 +147,7 @@ I’m **Vivek Dalvi**, Founder & Full-Stack Developer at **DevCart Technologies*
 
 <div align="center">
 
-<a href="https://github.com/vivekdalvi147"><img src="./assets/github.svg" width="100%" alt="GitHub: vivekdalvi147" /></a>
+<a href="https://github.com/vivek-dalvi/"><img src="./assets/github.svg" width="100%" alt="GitHub: vivek-dalvi" /></a>
 <a href="https://devcart-technologies.com"><img src="./assets/website.svg" width="100%" alt="DevCart Technologies website" /></a>
 <a href="mailto:info@devcart-technologies.com"><img src="./assets/email.svg" width="100%" alt="Email: info@devcart-technologies.com" /></a>
 <a href="https://www.instagram.com/devcart_technologies/"><img src="./assets/instagram.svg" width="100%" alt="Instagram: @devcart_technologies" /></a>

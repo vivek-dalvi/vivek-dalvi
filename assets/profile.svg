@@ -11,7 +11,7 @@
  <circle cx="118" cy="103" r="48" fill="#102E33" stroke="#42E3C1" stroke-width="2"/>
  <text x="118" y="119" text-anchor="middle" fill="#42E3C1" font-family="Arial,sans-serif" font-size="39" font-weight="800">VD</text>
  <text x="118" y="183" text-anchor="middle" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="16" font-weight="700">VIVEK DALVI</text>
- <text x="118" y="208" text-anchor="middle" fill="#A4C1BE" font-family="monospace" font-size="11">@vivekdalvi147</text>
+ <text x="118" y="208" text-anchor="middle" fill="#A4C1BE" font-family="monospace" font-size="11">@vivek-dalvi</text>
  <text x="244" y="65" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="27" font-weight="800">DEVCART TECHNOLOGIES</text>
  <text x="244" y="94" fill="#42E3C1" font-family="Arial,sans-serif" font-size="15" font-weight="700">FOUNDER · FULL-STACK DEVELOPER</text>
  <path d="M244 119H836" stroke="#1D454A"/>
