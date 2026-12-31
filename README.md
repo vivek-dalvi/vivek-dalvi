@@ -18,7 +18,118 @@ I’m **Vivek Dalvi**, Founder & Full-Stack Developer at **DevCart Technologies*
 
 ## Tech stack
 
-<img src="./assets/stack.svg" width="100%" alt="Frontend, backend, Android, AI automation, and workflow technologies" />
+<img src="./assets/stack.svg" width="100%" alt="Vivek Dalvi complete animated technical skills across 12 categories: Programming Languages, Frontend Development, Backend Development, Android Development, AI and Automation, Cloud and Deployment, Database and Authentication, Payment Integration, Automation and APIs, Developer Tools, Other Development Skills, and Currently Exploring" />
+
+<details>
+<summary><strong>View full technical skills list (12 categories · 76 unique / 80 listed)</strong></summary>
+
+<br />
+
+### Programming Languages
+- HTML5
+- CSS3
+- JavaScript
+- TypeScript
+- Python
+- Kotlin
+
+### Frontend Development
+- React.js
+- Next.js
+- Responsive Web Design
+- Modern UI Development
+- Component-Based Architecture
+- Website Development
+- Landing Page Development
+
+### Backend Development
+- Node.js
+- REST API Development
+- API Integration
+- Firebase Authentication
+- Firebase Realtime Database
+- Server-Side Development
+- OAuth Authentication
+- JWT Authentication
+- Role-Based Access Control (RBAC)
+- HTTP-Only Cookies
+
+### Android Development
+- Native Android Development
+- Kotlin
+- Offline Android Applications
+- Android App Development
+- Android App Bundle (AAB)
+
+### AI & Automation
+- AI API Integration
+- LLM Integration
+- AI-Powered Applications
+- Prompt Engineering
+- AI Tools Development
+- AI Workflow Automation
+- API-Based Automation
+- Model/API Integration
+
+### Cloud & Deployment
+- Cloudflare Workers
+- Cloudflare R2
+- Cloudflare DNS
+- OpenNext for Cloudflare
+- Firebase
+- GitHub Actions
+- Cloud Deployment
+- Domain & Hosting Configuration
+
+### Database & Authentication
+- Firebase Realtime Database
+- Firebase Authentication
+- Service Account Authentication
+- OAuth 2.0
+- JWT
+- API Authentication
+
+### Payment Integration
+- Cashfree Payment Gateway
+- Payment API Integration
+- Payment Workflow Integration
+
+### Automation & APIs
+- Python Scripting
+- Google Search API Integration
+- Blogger API
+- REST API Automation
+- GitHub Actions Automation
+- Data Extraction Workflows
+
+### Developer Tools
+- Git
+- GitHub
+- Google Antigravity IDE
+- Cloudflare Dashboard
+- Firebase Console
+- Android Development Tools
+
+### Other Development Skills
+- Full-Stack Web Development
+- Business Website Development
+- E-Commerce Website Development
+- Web Application Development
+- Website Bug Fixing
+- Debugging & Troubleshooting
+- API Integration
+- Deployment & Configuration
+- Technical Problem Solving
+
+### Currently Exploring
+- Unreal Engine 5
+- ESP32 / ESP32-S3
+- Embedded Systems
+- AI-Powered Robotics
+- Computer Vision
+- Hardware & Software Integration
+
+</details>
 
 ## Selected projects
 
