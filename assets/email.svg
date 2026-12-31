@@ -1,13 +1,109 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 94" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 102" role="img" aria-labelledby="title desc">
 <title id="title">Contact Vivek Dalvi — EMAIL</title>
 <desc id="desc">EMAIL: info@devcart-technologies.com</desc>
-<defs></defs>
+<defs>
+  <pattern id="sc2" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#1D454A" stroke-width="0.6" opacity="0.52"/>
+  </pattern>
+  <pattern id="sc2Dots" width="28" height="28" patternUnits="userSpaceOnUse">
+    <circle cx="14" cy="14" r="1" fill="#1D454A" opacity="0.62"/>
+  </pattern>
+  <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0E2B30"/>
+    <stop offset="100%" stop-color="#0A2024"/>
+  </linearGradient>
+  <linearGradient id="cardAltGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#113036"/>
+    <stop offset="100%" stop-color="#091E22"/>
+  </linearGradient>
+  <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#ECF8F6" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#ECF8F6" stop-opacity="0.055"/>
+    <stop offset="100%" stop-color="#ECF8F6" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="laserGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#42E3C1"/>
+    <stop offset="35%" stop-color="#75B7FF"/>
+    <stop offset="70%" stop-color="#B59BFF"/>
+    <stop offset="100%" stop-color="#FFC66D"/>
+  </linearGradient>
+  <radialGradient id="auraMint" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#42E3C1" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#42E3C1" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="auraLav" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#B59BFF" stop-opacity="0.14"/>
+    <stop offset="100%" stop-color="#B59BFF" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="auraAmber" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFC66D" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#FFC66D" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="auraSky" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#75B7FF" stop-opacity="0.14"/>
+    <stop offset="100%" stop-color="#75B7FF" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="outerClip"><rect width="1000" height="102" rx="18"/></clipPath>
+  <style>
+    @keyframes borderRun {
+      from { stroke-dashoffset: 2166.8; }
+      to   { stroke-dashoffset: 0; }
+    }
+    @keyframes pulseSlow {
+      0%, 100% { opacity: 0.48; }
+      50%      { opacity: 1; }
+    }
+    @keyframes gridFade {
+      0%, 100% { opacity: 0.45; }
+      50%      { opacity: 0.78; }
+    }
+    .laser-border {
+      stroke-dasharray: 190 1976.8;
+      animation: borderRun 9.5s linear infinite;
+    }
+    .beacon { animation: pulseSlow 2.4s ease-in-out infinite; }
+    .grid-fade { animation: gridFade 7.5s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .laser-border, .beacon, .grid-fade { animation: none !important; }
+    }
+  </style>
+</defs>
+<rect width="1000" height="102" rx="18" fill="#071A1D"/>
+<g clip-path="url(#outerClip)">
+  <rect width="1000" height="102" fill="url(#sc2Dots)" opacity="0.35"/>
+  <circle cx="52" cy="51" r="95" fill="#FFC66D" opacity="0.09">
+    <animate attributeName="opacity" values="0.05;0.14;0.05" dur="4.4s" begin="-2.90s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Diagonal glass sheen wave staggered across all 4 contact cards -->
+  <rect x="-240" y="-30" width="180" height="162" fill="url(#sheenGrad)" transform="skewX(-22)">
+    <animate attributeName="x" values="-260;1260;1260" keyTimes="0;0.4;1" dur="7.6s" begin="-2.90s" repeatCount="indefinite"/>
+  </rect>
+  <!-- Top sliding accent beam -->
+  <rect x="-150" y="0" width="150" height="2.2" rx="1.1" fill="#FFC66D" opacity="0.88">
+    <animate attributeName="x" values="-150;1020" dur="6.2s" begin="-2.90s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<rect x="1" y="1" width="998" height="100" rx="17" fill="none" stroke="#1D454A" stroke-width="1.5"/><rect x="1" y="1" width="998" height="100" rx="17" fill="none" stroke="#FFC66D" stroke-width="2" class="laser-border" opacity="0.86"/>
 
-    <rect width="1000" height="94" rx="18" fill="#071A1D"/><rect x="1" y="1" width="998" height="92" rx="17" fill="none" stroke="#1D454A"/>
-    <rect x="20" y="17" width="60" height="60" rx="15" fill="#FFC66D" opacity=".15" stroke="#FFC66D"/>
-    <text x="50" y="56" text-anchor="middle" fill="#FFC66D" font-family="Arial,sans-serif" font-size="24" font-weight="700">@</text>
-    <text x="105" y="40" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="21" font-weight="800">EMAIL</text>
-    <text x="105" y="66" fill="#A4C1BE" font-family="monospace" font-size="15">info@devcart-technologies.com</text>
-    <text x="950" y="61" text-anchor="middle" fill="#FFC66D" font-family="Arial,sans-serif" font-size="34">›</text>
-    
+<!-- Crisp vector icon badge -->
+<rect x="21" y="20" width="62" height="62" rx="15" fill="#FFC66D" fill-opacity="0.13" stroke="#FFC66D" stroke-opacity="0.65" stroke-width="1.2"/>
+<g transform="translate(36 35)" fill="none" stroke="#FFC66D" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6.5" width="26" height="19" rx="3.5"/><path d="M4.2 8.2 L16 17.5 L27.8 8.2"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.0s" repeatCount="indefinite"/></path></g>
+
+<!-- Title + Handle -->
+<text x="108" y="44" fill="#ECF8F6" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="800" letter-spacing="0.4">EMAIL</text>
+<text x="108" y="70" fill="#DCF3EF" font-family="monospace" font-size="14.8">info@devcart-technologies.com</text>
+
+<!-- Action pill badge -->
+<rect x="813" y="36" width="121" height="30" rx="15" fill="#102E33" stroke="#FFC66D" stroke-opacity="0.5" stroke-width="1.1"/>
+<circle cx="827" cy="51" r="3.1" fill="#FFC66D">
+  <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" begin="-2.90s" repeatCount="indefinite"/>
+</circle>
+<text x="838" y="54.8" fill="#FFC66D" font-family="monospace" font-size="10.6" font-weight="700" letter-spacing="1.0">SEND EMAIL</text>
+
+<!-- Animated right chevron -->
+<g transform="translate(958 51)">
+  <path d="M-4 -9 L5 0 L-4 9" fill="none" stroke="#FFC66D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <animateTransform attributeName="transform" type="translate" values="-2 0;4 0;-2 0" dur="1.9s" begin="-2.90s" repeatCount="indefinite"/>
+  </path>
+</g>
 </svg>

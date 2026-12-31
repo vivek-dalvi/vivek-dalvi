@@ -1,27 +1,140 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 448" role="img" aria-labelledby="title desc">
 <title id="title">Vivek Dalvi developer profile card</title>
-<desc id="desc">Developer identification card for Vivek Dalvi, founder of DevCart Technologies, focused on web, Android, and AI integrations.</desc>
-<defs><linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102E33"/><stop offset="1" stop-color="#0C2529"/></linearGradient></defs>
-
-<rect width="1000" height="440" rx="28" fill="#071A1D"/><rect x="1" y="1" width="998" height="438" rx="27" fill="none" stroke="#1D454A"/>
-<text x="60" y="62" fill="#42E3C1" font-family="monospace" font-size="13" letter-spacing="2.5">DEVELOPER PROFILE</text>
-<g transform="translate(60 100)">
- <rect width="880" height="280" rx="24" fill="url(#card)" stroke="#1D454A" stroke-width="1.5"/>
- <rect x="26" y="28" width="184" height="224" rx="18" fill="#071A1D" stroke="#1D454A"/>
- <circle cx="118" cy="103" r="48" fill="#102E33" stroke="#42E3C1" stroke-width="2"/>
- <text x="118" y="119" text-anchor="middle" fill="#42E3C1" font-family="Arial,sans-serif" font-size="39" font-weight="800">VD</text>
- <text x="118" y="183" text-anchor="middle" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="16" font-weight="700">VIVEK DALVI</text>
- <text x="118" y="208" text-anchor="middle" fill="#A4C1BE" font-family="monospace" font-size="11">@vivek-dalvi</text>
- <text x="244" y="65" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="27" font-weight="800">DEVCART TECHNOLOGIES</text>
- <text x="244" y="94" fill="#42E3C1" font-family="Arial,sans-serif" font-size="15" font-weight="700">FOUNDER · FULL-STACK DEVELOPER</text>
- <path d="M244 119H836" stroke="#1D454A"/>
- <text x="244" y="153" fill="#A4C1BE" font-family="monospace" font-size="12" letter-spacing="1.3">CURRENT FOCUS</text>
- <text x="244" y="183" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="17">Web platforms · Android · AI integrations</text>
- <text x="244" y="222" fill="#A4C1BE" font-family="monospace" font-size="12" letter-spacing="1.3">APPROACH</text>
- <text x="244" y="248" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="16">Build practical products with clean, maintainable technology.</text>
- <rect x="708" y="24" width="142" height="29" rx="14" fill="#42E3C1" opacity=".13" stroke="#42E3C1"/>
- <text x="779" y="43" text-anchor="middle" fill="#42E3C1" font-family="monospace" font-size="11" font-weight="700">PRODUCT BUILDER</text>
+<desc id="desc">Animated developer identification card for Vivek Dalvi (@vivek-dalvi), founder of DevCart Technologies.</desc>
+<defs>
+  <pattern id="profGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#1D454A" stroke-width="0.6" opacity="0.52"/>
+  </pattern>
+  <pattern id="profGridDots" width="28" height="28" patternUnits="userSpaceOnUse">
+    <circle cx="14" cy="14" r="1" fill="#1D454A" opacity="0.62"/>
+  </pattern>
+  <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0E2B30"/>
+    <stop offset="100%" stop-color="#0A2024"/>
+  </linearGradient>
+  <linearGradient id="cardAltGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#113036"/>
+    <stop offset="100%" stop-color="#091E22"/>
+  </linearGradient>
+  <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#ECF8F6" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#ECF8F6" stop-opacity="0.055"/>
+    <stop offset="100%" stop-color="#ECF8F6" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="laserGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#42E3C1"/>
+    <stop offset="35%" stop-color="#75B7FF"/>
+    <stop offset="70%" stop-color="#B59BFF"/>
+    <stop offset="100%" stop-color="#FFC66D"/>
+  </linearGradient>
+  <radialGradient id="auraMint" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#42E3C1" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#42E3C1" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="auraLav" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#B59BFF" stop-opacity="0.14"/>
+    <stop offset="100%" stop-color="#B59BFF" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="auraAmber" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFC66D" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#FFC66D" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="auraSky" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#75B7FF" stop-opacity="0.14"/>
+    <stop offset="100%" stop-color="#75B7FF" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="outerClip"><rect width="1000" height="448" rx="28"/></clipPath>
+  <style>
+    @keyframes borderRun {
+      from { stroke-dashoffset: 2841.6; }
+      to   { stroke-dashoffset: 0; }
+    }
+    @keyframes pulseSlow {
+      0%, 100% { opacity: 0.48; }
+      50%      { opacity: 1; }
+    }
+    @keyframes gridFade {
+      0%, 100% { opacity: 0.45; }
+      50%      { opacity: 0.78; }
+    }
+    .laser-border {
+      stroke-dasharray: 260 2581.6;
+      animation: borderRun 12.0s linear infinite;
+    }
+    .beacon { animation: pulseSlow 2.4s ease-in-out infinite; }
+    .grid-fade { animation: gridFade 7.5s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .laser-border, .beacon, .grid-fade { animation: none !important; }
+    }
+  </style>
+</defs>
+<rect width="1000" height="448" rx="28" fill="#071A1D"/>
+<g clip-path="url(#outerClip)">
+  <rect width="1000" height="448" fill="url(#profGridDots)" class="grid-fade"/>
+  <circle cx="140" cy="120" r="240" fill="url(#auraMint)"><animate attributeName="r" values="210;260;210" dur="9s" repeatCount="indefinite"/></circle>
+  <circle cx="880" cy="340" r="240" fill="url(#auraLav)"><animate attributeName="r" values="210;260;210" dur="11s" repeatCount="indefinite"/></circle>
+  <circle cx="240" cy="68" r="1.5" fill="#42E3C1" opacity="0"><animate attributeName="cy" values="88;36" dur="13.0s" begin="-1.20s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.6;0.6;0" keyTimes="0;0.22;0.78;1" dur="13.0s" begin="-1.20s" repeatCount="indefinite"/></circle>
+<circle cx="730" cy="62" r="1.6" fill="#75B7FF" opacity="0"><animate attributeName="cy" values="82;30" dur="12.0s" begin="-3.80s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.6;0.6;0" keyTimes="0;0.22;0.78;1" dur="12.0s" begin="-3.80s" repeatCount="indefinite"/></circle>
+<circle cx="940" cy="220" r="1.5" fill="#B59BFF" opacity="0"><animate attributeName="cy" values="240;188" dur="14.0s" begin="-5.10s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.6;0.6;0" keyTimes="0;0.22;0.78;1" dur="14.0s" begin="-5.10s" repeatCount="indefinite"/></circle>
 </g>
-<text x="60" y="416" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="13">Independent creator · DevCart Technologies</text>
+<rect x="1" y="1" width="998" height="446" rx="27" fill="none" stroke="#1D454A" stroke-width="1.5"/><rect x="1" y="1" width="998" height="446" rx="27" fill="none" stroke="url(#laserGrad)" stroke-width="2" class="laser-border" opacity="0.86"/>
+<rect x="48" y="34" width="209" height="28" rx="14" fill="#102E33" stroke="#1D454A" stroke-width="1.1"/><circle cx="64" cy="48" r="3.8" fill="#42E3C1" class="beacon"/><circle cx="64" cy="48" r="3.8" fill="none" stroke="#42E3C1" stroke-width="1.3" opacity="0.6"><animate attributeName="r" values="3.8;9.5" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.75;0" dur="2.2s" repeatCount="indefinite"/></circle><text x="77" y="52.2" fill="#42E3C1" font-family="monospace" font-size="11.2" font-weight="700" letter-spacing="1.8">DEVELOPER PROFILE</text>
 
+<!-- Main ID card -->
+<g transform="translate(48 88)">
+  <clipPath id="idCardClip"><rect width="904" height="294" rx="22"/></clipPath><g clip-path="url(#idCardClip)"><rect x="-220" y="-40" width="160" height="374" fill="url(#sheenGrad)" transform="skewX(-22)"><animate attributeName="x" values="-240;1144;1144" keyTimes="0;0.34;1" dur="9.5s" begin="-2.00s" repeatCount="indefinite"/></rect></g>
+  <rect width="904" height="294" rx="22" fill="url(#cardAltGrad)" stroke="#1D454A" stroke-width="1.5"/>
+  <g clip-path="url(#idCardClip)"><rect x="-130" y="0" width="130" height="2.2" rx="1.1" fill="#42E3C1" opacity="0.9"><animate attributeName="x" values="-130;924" dur="7.2s" begin="-1.50s" repeatCount="indefinite"/></rect></g>
+
+  <!-- Corner tech brackets -->
+  <path d="M14 34 V14 H34" fill="none" stroke="#42E3C1" stroke-width="1.8" opacity="0.55"/>
+  <path d="M870 14 H890 V34" fill="none" stroke="#B59BFF" stroke-width="1.8" opacity="0.55"/>
+  <path d="M14 260 V280 H34" fill="none" stroke="#75B7FF" stroke-width="1.8" opacity="0.55"/>
+  <path d="M870 280 H890 V260" fill="none" stroke="#FFC66D" stroke-width="1.8" opacity="0.55"/>
+
+  <!-- Left avatar panel -->
+  <rect x="26" y="28" width="194" height="238" rx="18" fill="#071A1D" stroke="#1D454A" stroke-width="1.2"/>
+  <g transform="translate(123 112)">
+    <circle r="59" fill="none" stroke="#42E3C1" stroke-width="1.2" stroke-dasharray="6 6" opacity="0.45">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="51" fill="none" stroke="#B59BFF" stroke-width="1.8" stroke-dasharray="70 250" stroke-linecap="round" opacity="0.7">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="46" fill="#102E33" stroke="#42E3C1" stroke-width="2"/>
+    <text y="13" text-anchor="middle" fill="#42E3C1" font-family="Arial,Helvetica,sans-serif" font-size="37" font-weight="800">VD</text>
+    <!-- Subtle active status dot -->
+    <circle cx="34" cy="31" r="7" fill="#071A1D"/>
+    <circle cx="34" cy="31" r="4.5" fill="#42E3C1" class="beacon"/>
+  </g>
+  <text x="123" y="206" text-anchor="middle" fill="#ECF8F6" font-family="Arial,Helvetica,sans-serif" font-size="16.5" font-weight="800">VIVEK DALVI</text>
+  <rect x="65" y="218" width="116" height="24" rx="12" fill="#102E33" stroke="#1D454A"/>
+  <text x="123" y="234" text-anchor="middle" fill="#42E3C1" font-family="monospace" font-size="11.2" font-weight="700">@vivek-dalvi</text>
+
+  <!-- Right info panel -->
+  <text x="256" y="70" fill="#ECF8F6" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="800">DEVCART TECHNOLOGIES</text>
+  <text x="256" y="100" fill="#42E3C1" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="0.4">FOUNDER · FULL-STACK DEVELOPER</text>
+
+  <!-- PRODUCT BUILDER badge (measured cleanly!) -->
+  <rect x="706" y="44" width="170" height="30" rx="15" fill="#42E3C1" fill-opacity="0.12" stroke="#42E3C1" stroke-opacity="0.7" stroke-width="1.1"/>
+  <circle cx="720" cy="59" r="3.2" fill="#42E3C1" class="beacon"/>
+  <text x="730" y="62.8" fill="#42E3C1" font-family="monospace" font-size="10.6" font-weight="700" letter-spacing="1">PRODUCT BUILDER</text>
+
+  <!-- Animated divider line -->
+  <line x1="256" y1="126" x2="876" y2="126" stroke="#1D454A" stroke-width="1.2"/>
+  <rect x="256" y="124.8" width="96" height="2.4" rx="1.2" fill="url(#laserGrad)">
+    <animate attributeName="x" values="256;780;256" dur="7.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="256" y="160" fill="#A4C1BE" font-family="monospace" font-size="11.5" letter-spacing="1.4">CURRENT FOCUS</text>
+  <circle cx="262" cy="187" r="3.6" fill="#42E3C1"/><text x="274" y="191.5" fill="#ECF8F6" font-family="Arial,Helvetica,sans-serif" font-size="16.5">Web platforms</text>
+  <circle cx="408" cy="187" r="3.6" fill="#B59BFF"/><text x="420" y="191.5" fill="#ECF8F6" font-family="Arial,Helvetica,sans-serif" font-size="16.5">Android</text>
+  <circle cx="508" cy="187" r="3.6" fill="#FFC66D"/><text x="520" y="191.5" fill="#ECF8F6" font-family="Arial,Helvetica,sans-serif" font-size="16.5">AI integrations</text>
+
+  <text x="256" y="229" fill="#A4C1BE" font-family="monospace" font-size="11.5" letter-spacing="1.4">APPROACH</text>
+  <text x="256" y="257" fill="#DCF3EF" font-family="Arial,Helvetica,sans-serif" font-size="15.8">Build practical products with clean, maintainable technology.</text>
+</g>
+
+<text x="48" y="420" fill="#A4C1BE" font-family="Arial,Helvetica,sans-serif" font-size="13">Independent creator · DevCart Technologies</text>
+<text x="952" y="420" text-anchor="end" fill="#42E3C1" font-family="monospace" font-size="11.5" letter-spacing="1.2" opacity="0.88">github.com/vivek-dalvi</text>
 </svg>

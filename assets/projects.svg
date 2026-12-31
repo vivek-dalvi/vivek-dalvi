@@ -1,53 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 690" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 730" role="img" aria-labelledby="title desc">
 <title id="title">Projects by Vivek Dalvi</title>
-<desc id="desc">Selected DevCart, Audivo, DevCart Today, BolStack, and RTO Test Online projects.</desc>
-<defs></defs>
-<rect width="1000" height="690" rx="28" fill="#071A1D"/><rect x="1" y="1" width="998" height="688" rx="27" fill="none" stroke="#1D454A"/>
-<text x="60" y="62" fill="#42E3C1" font-family="monospace" font-size="13" letter-spacing="2.5">SELECTED BUILDS</text><text x="60" y="108" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="32" font-weight="800">Projects &amp; product work.</text>
-<g transform="translate(60 140)">
-      <rect width="420" height="164" rx="19" fill="#0C2529" stroke="#1D454A"/>
-      <rect x="18" y="18" width="43" height="31" rx="10" fill="#42E3C1" opacity=".15" stroke="#42E3C1"/>
-      <text x="39" y="39" text-anchor="middle" fill="#42E3C1" font-family="monospace" font-size="12" font-weight="700">01</text>
-      <text x="76" y="40" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="17" font-weight="800">DEVCART TECHNOLOGIES</text>
-      <path d="M20 66H400" stroke="#1D454A"/>
-      <text x="20" y="96" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">Websites, web apps, e-commerce</text>
-      <text x="20" y="119" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">and business-focused digital solutions.</text>
-      <text x="20" y="148" fill="#42E3C1" font-family="monospace" font-size="12">devcart-technologies.com</text>
-    </g><g transform="translate(520 140)">
-      <rect width="420" height="164" rx="19" fill="#0C2529" stroke="#1D454A"/>
-      <rect x="18" y="18" width="43" height="31" rx="10" fill="#B59BFF" opacity=".15" stroke="#B59BFF"/>
-      <text x="39" y="39" text-anchor="middle" fill="#B59BFF" font-family="monospace" font-size="12" font-weight="700">02</text>
-      <text x="76" y="40" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="17" font-weight="800">AUDIVO</text>
-      <path d="M20 66H400" stroke="#1D454A"/>
-      <text x="20" y="96" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">Native Android music player</text>
-      <text x="20" y="119" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">designed for offline, ad-free listening.</text>
-      <text x="20" y="148" fill="#B59BFF" font-family="monospace" font-size="12">Android · Kotlin</text>
-    </g><g transform="translate(60 330)">
-      <rect width="420" height="164" rx="19" fill="#0C2529" stroke="#1D454A"/>
-      <rect x="18" y="18" width="43" height="31" rx="10" fill="#FFC66D" opacity=".15" stroke="#FFC66D"/>
-      <text x="39" y="39" text-anchor="middle" fill="#FFC66D" font-family="monospace" font-size="12" font-weight="700">03</text>
-      <text x="76" y="40" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="17" font-weight="800">DEVCART TODAY</text>
-      <path d="M20 66H400" stroke="#1D454A"/>
-      <text x="20" y="96" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">Technology news and publishing</text>
-      <text x="20" y="119" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">with an automated content workflow.</text>
-      <text x="20" y="148" fill="#FFC66D" font-family="monospace" font-size="12">devcarttoday.com</text>
-    </g><g transform="translate(520 330)">
-      <rect width="420" height="164" rx="19" fill="#0C2529" stroke="#1D454A"/>
-      <rect x="18" y="18" width="43" height="31" rx="10" fill="#75B7FF" opacity=".15" stroke="#75B7FF"/>
-      <text x="39" y="39" text-anchor="middle" fill="#75B7FF" font-family="monospace" font-size="12" font-weight="700">04</text>
-      <text x="76" y="40" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="17" font-weight="800">BOLSTACK</text>
-      <path d="M20 66H400" stroke="#1D454A"/>
-      <text x="20" y="96" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">Developer-focused AI tooling</text>
-      <text x="20" y="119" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">and API platform experiments.</text>
-      <text x="20" y="148" fill="#75B7FF" font-family="monospace" font-size="12">bolstack.com</text>
-    </g><g transform="translate(60 520)">
-      <rect width="420" height="164" rx="19" fill="#0C2529" stroke="#1D454A"/>
-      <rect x="18" y="18" width="43" height="31" rx="10" fill="#42E3C1" opacity=".15" stroke="#42E3C1"/>
-      <text x="39" y="39" text-anchor="middle" fill="#42E3C1" font-family="monospace" font-size="12" font-weight="700">05</text>
-      <text x="76" y="40" fill="#ECF8F6" font-family="Arial,sans-serif" font-size="17" font-weight="800">RTO TEST ONLINE</text>
-      <path d="M20 66H400" stroke="#1D454A"/>
-      <text x="20" y="96" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">RTO learning and test platform</text>
-      <text x="20" y="119" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="14">built for a client project.</text>
-      <text x="20" y="148" fill="#42E3C1" font-family="monospace" font-size="12">rtotestonline.com</text>
-    </g><text x="520" y="596" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="15">A mix of client work, personal products</text><text x="520" y="620" fill="#A4C1BE" font-family="Arial,sans-serif" font-size="15">and ongoing developer tools.</text><text x="520" y="657" fill="#42E3C1" font-family="monospace" font-size="12">BUILD · LEARN · IMPROVE</text>
+<desc id="desc">Animated showcase of selected projects: DevCart Technologies, Audivo, DevCart Today, BolStack, and RTO Test Online.</desc>
+<defs>
+  <pattern id="projGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#1D454A" stroke-width="0.6" opacity="0.52"/>
+  </pattern>
+  <pattern id="projGridDots" width="28" height="28" patternUnits="userSpaceOnUse">
+    <circle cx="14" cy="14" r="1" fill="#1D454A" opacity="0.62"/>
+  </pattern>
+  <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0E2B30"/>
+    <stop offset="100%" stop-color="#0A2024"/>
+  </linearGradient>
+  <linearGradient id="cardAltGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#113036"/>
+    <stop offset="100%" stop-color="#091E22"/>
+  </linearGradient>
+  <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#ECF8F6" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#ECF8F6" stop-opacity="0.055"/>
+    <stop offset="100%" stop-color="#ECF8F6" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="laserGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#42E3C1"/>
+    <stop offset="35%" stop-color="#75B7FF"/>
+    <stop offset="70%" stop-color="#B59BFF"/>
+    <stop offset="100%" stop-color="#FFC66D"/>
+  </linearGradient>
+  <radialGradient id="auraMint" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#42E3C1" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#42E3C1" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="auraLav" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#B59BFF" stop-opacity="0.14"/>
+    <stop offset="100%" stop-color="#B59BFF" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="auraAmber" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFC66D" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#FFC66D" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="auraSky" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#75B7FF" stop-opacity="0.14"/>
+    <stop offset="100%" stop-color="#75B7FF" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="outerClip"><rect width="1000" height="730" rx="28"/></clipPath>
+  <style>
+    @keyframes borderRun {
+      from { stroke-dashoffset: 3405.6; }
+      to   { stroke-dashoffset: 0; }
+    }
+    @keyframes pulseSlow {
+      0%, 100% { opacity: 0.48; }
+      50%      { opacity: 1; }
+    }
+    @keyframes gridFade {
+      0%, 100% { opacity: 0.45; }
+      50%      { opacity: 0.78; }
+    }
+    .laser-border {
+      stroke-dasharray: 280 3125.6;
+      animation: borderRun 12.5s linear infinite;
+    }
+    .beacon { animation: pulseSlow 2.4s ease-in-out infinite; }
+    .grid-fade { animation: gridFade 7.5s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .laser-border, .beacon, .grid-fade { animation: none !important; }
+    }
+  </style>
+</defs>
+<rect width="1000" height="730" rx="28" fill="#071A1D"/>
+<g clip-path="url(#outerClip)">
+  <rect width="1000" height="730" fill="url(#projGridDots)" class="grid-fade"/>
+  <circle cx="880" cy="110" r="240" fill="url(#auraSky)"><animate attributeName="cx" values="880;810;880" dur="14s" repeatCount="indefinite"/></circle>
+  <circle cx="120" cy="560" r="260" fill="url(#auraMint)"><animate attributeName="cy" values="560;490;560" dur="15s" repeatCount="indefinite"/></circle>
+  <circle cx="140" cy="120" r="1.6" fill="#42E3C1" opacity="0"><animate attributeName="cy" values="140;88" dur="13.0s" begin="-1.00s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.6;0.6;0" keyTimes="0;0.22;0.78;1" dur="13.0s" begin="-1.00s" repeatCount="indefinite"/></circle>
+<circle cx="495" cy="90" r="1.5" fill="#B59BFF" opacity="0"><animate attributeName="cy" values="110;58" dur="14.0s" begin="-3.80s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.6;0.6;0" keyTimes="0;0.22;0.78;1" dur="14.0s" begin="-3.80s" repeatCount="indefinite"/></circle>
+<circle cx="900" cy="320" r="1.7" fill="#FFC66D" opacity="0"><animate attributeName="cy" values="340;288" dur="12.0s" begin="-2.20s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.6;0.6;0" keyTimes="0;0.22;0.78;1" dur="12.0s" begin="-2.20s" repeatCount="indefinite"/></circle>
+<circle cx="70" cy="640" r="1.6" fill="#75B7FF" opacity="0"><animate attributeName="cy" values="660;608" dur="13.0s" begin="-4.50s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.6;0.6;0" keyTimes="0;0.22;0.78;1" dur="13.0s" begin="-4.50s" repeatCount="indefinite"/></circle>
+<circle cx="840" cy="660" r="1.5" fill="#42E3C1" opacity="0"><animate attributeName="cy" values="680;628" dur="12.0s" begin="-0.60s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.6;0.6;0" keyTimes="0;0.22;0.78;1" dur="12.0s" begin="-0.60s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="1" y="1" width="998" height="728" rx="27" fill="none" stroke="#1D454A" stroke-width="1.5"/><rect x="1" y="1" width="998" height="728" rx="27" fill="none" stroke="url(#laserGrad)" stroke-width="2" class="laser-border" opacity="0.86"/>
+<rect x="48" y="36" width="187" height="28" rx="14" fill="#102E33" stroke="#1D454A" stroke-width="1.1"/><circle cx="64" cy="50" r="3.8" fill="#42E3C1" class="beacon"/><circle cx="64" cy="50" r="3.8" fill="none" stroke="#42E3C1" stroke-width="1.3" opacity="0.6"><animate attributeName="r" values="3.8;9.5" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.75;0" dur="2.2s" repeatCount="indefinite"/></circle><text x="77" y="54.2" fill="#42E3C1" font-family="monospace" font-size="11.2" font-weight="700" letter-spacing="1.8">SELECTED BUILDS</text>
+<text x="48" y="114" fill="#ECF8F6" font-family="Arial,Helvetica,sans-serif" font-size="33" font-weight="800" letter-spacing="-0.5">Projects &amp; product work.</text>
+<rect x="814" y="84" width="138" height="28" rx="14" fill="#102E33" stroke="#1D454A"/>
+<circle cx="830" cy="98" r="3.2" fill="#42E3C1" class="beacon"/>
+<text x="842" y="102" fill="#A4C1BE" font-family="monospace" font-size="10.8" font-weight="700" letter-spacing="1.1">5 FEATURED</text>
+<g transform="translate(48 146)"><clipPath id="pr0"><rect width="438" height="158" rx="18"/></clipPath><g clip-path="url(#pr0)"><rect x="-220" y="-40" width="160" height="238" fill="url(#sheenGrad)" transform="skewX(-22)"><animate attributeName="x" values="-240;678;678" keyTimes="0;0.34;1" dur="9.5s" begin="0.00s" repeatCount="indefinite"/></rect></g><rect width="438" height="158" rx="18" fill="url(#cardGrad)" stroke="#1D454A" stroke-width="1.2"><animate attributeName="stroke" values="#1D454A;#42E3C1;#1D454A" keyTimes="0;0.18;0.58" dur="7.5s" begin="0.0s" repeatCount="indefinite"/></rect><g clip-path="url(#pr0)"><rect x="-130" y="0" width="130" height="2.2" rx="1.1" fill="#42E3C1" opacity="0.9"><animate attributeName="x" values="-130;458" dur="6.8s" begin="0.00s" repeatCount="indefinite"/></rect></g><rect x="18" y="16" width="42" height="30" rx="10" fill="#42E3C1" fill-opacity="0.14" stroke="#42E3C1" stroke-opacity="0.68" stroke-width="1.1"/><text x="39" y="36" text-anchor="middle" fill="#42E3C1" font-family="monospace" font-size="12" font-weight="700">01</text><text x="72" y="37" fill="#ECF8F6" font-family="Arial,Helvetica,sans-serif" font-size="16.5" font-weight="800">DEVCART TECHNOLOGIES</text><line x1="18" y1="60" x2="420" y2="60" stroke="#1D454A" stroke-width="1"/><rect x="18" y="59.2" width="44" height="1.6" rx="0.8" fill="#42E3C1" opacity="0.75"><animate attributeName="x" values="18;376;18" dur="7.6s" begin="0.0s" repeatCount="indefinite"/></rect><text x="18" y="88" fill="#DCF3EF" font-family="Arial,Helvetica,sans-serif" font-size="13.8">Websites, web apps, e-commerce</text><text x="18" y="110" fill="#A4C1BE" font-family="Arial,Helvetica,sans-serif" font-size="13.8">and business-focused digital solutions.</text><text x="18" y="139" fill="#42E3C1" font-family="monospace" font-size="12" font-weight="700">devcart-technologies.com</text><g transform="translate(406 135)"><circle r="4" fill="#42E3C1" opacity="0.85"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle><text x="0" y="-22" text-anchor="middle" fill="#42E3C1" font-family="Arial,sans-serif" font-size="14" opacity="0.7"><animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0" dur="3.0s" begin="0.0s" repeatCount="indefinite"/>↗</text></g></g><g transform="translate(514 146)"><clipPath id="pr1"><rect width="438" height="158" rx="18"/></clipPath><g clip-path="url(#pr1)"><rect x="-220" y="-40" width="160" height="238" fill="url(#sheenGrad)" transform="skewX(-22)"><animate attributeName="x" values="-240;678;678" keyTimes="0;0.34;1" dur="9.5s" begin="-1.40s" repeatCount="indefinite"/></rect></g><rect width="438" height="158" rx="18" fill="url(#cardGrad)" stroke="#1D454A" stroke-width="1.2"><animate attributeName="stroke" values="#1D454A;#B59BFF;#1D454A" keyTimes="0;0.18;0.58" dur="7.5s" begin="-1.4s" repeatCount="indefinite"/></rect><g clip-path="url(#pr1)"><rect x="-130" y="0" width="130" height="2.2" rx="1.1" fill="#B59BFF" opacity="0.9"><animate attributeName="x" values="-130;458" dur="6.8s" begin="-1.40s" repeatCount="indefinite"/></rect></g><rect x="18" y="16" width="42" height="30" rx="10" fill="#B59BFF" fill-opacity="0.14" stroke="#B59BFF" stroke-opacity="0.68" stroke-width="1.1"/><text x="39" y="36" text-anchor="middle" fill="#B59BFF" font-family="monospace" font-size="12" font-weight="700">02</text><text x="72" y="37" fill="#ECF8F6" font-family="Arial,Helvetica,sans-serif" font-size="16.5" font-weight="800">AUDIVO</text><line x1="18" y1="60" x2="420" y2="60" stroke="#1D454A" stroke-width="1"/><rect x="18" y="59.2" width="44" height="1.6" rx="0.8" fill="#B59BFF" opacity="0.75"><animate attributeName="x" values="18;376;18" dur="7.6s" begin="-1.4s" repeatCount="indefinite"/></rect><text x="18" y="88" fill="#DCF3EF" font-family="Arial,Helvetica,sans-serif" font-size="13.8">Native Android music player</text><text x="18" y="110" fill="#A4C1BE" font-family="Arial,Helvetica,sans-serif" font-size="13.8">designed for offline, ad-free listening.</text><text x="18" y="139" fill="#B59BFF" font-family="monospace" font-size="12" font-weight="700">Android · Kotlin</text><g transform="translate(394 126)"><rect x="0" y="7" width="4" height="7" rx="2" fill="#B59BFF" opacity="0.85"><animate attributeName="height" values="3;11;3" dur="1.10s" repeatCount="indefinite"/><animate attributeName="y" values="11;3;11" dur="1.10s" repeatCount="indefinite"/></rect><rect x="7" y="1" width="4" height="13" rx="2" fill="#B59BFF" opacity="0.85"><animate attributeName="height" values="9;17;9" dur="1.32s" repeatCount="indefinite"/><animate attributeName="y" values="5;-3;5" dur="1.32s" repeatCount="indefinite"/></rect><rect x="14" y="5" width="4" height="9" rx="2" fill="#B59BFF" opacity="0.85"><animate attributeName="height" values="5;13;5" dur="1.54s" repeatCount="indefinite"/><animate attributeName="y" values="9;1;9" dur="1.54s" repeatCount="indefinite"/></rect><rect x="21" y="3" width="4" height="11" rx="2" fill="#B59BFF" opacity="0.85"><animate attributeName="height" values="7;15;7" dur="1.76s" repeatCount="indefinite"/><animate attributeName="y" values="7;-1;7" dur="1.76s" repeatCount="indefinite"/></rect></g></g><g transform="translate(48 326)"><clipPath id="pr2"><rect width="438" height="158" rx="18"/></clipPath><g clip-path="url(#pr2)"><rect x="-220" y="-40" width="160" height="238" fill="url(#sheenGrad)" transform="skewX(-22)"><animate attributeName="x" values="-240;678;678" keyTimes="0;0.34;1" dur="9.5s" begin="-2.80s" repeatCount="indefinite"/></rect></g><rect width="438" height="158" rx="18" fill="url(#cardGrad)" stroke="#1D454A" stroke-width="1.2"><animate attributeName="stroke" values="#1D454A;#FFC66D;#1D454A" keyTimes="0;0.18;0.58" dur="7.5s" begin="-2.8s" repeatCount="indefinite"/></rect><g clip-path="url(#pr2)"><rect x="-130" y="0" width="130" height="2.2" rx="1.1" fill="#FFC66D" opacity="0.9"><animate attributeName="x" values="-130;458" dur="6.8s" begin="-2.80s" repeatCount="indefinite"/></rect></g><rect x="18" y="16" width="42" height="30" rx="10" fill="#FFC66D" fill-opacity="0.14" stroke="#FFC66D" stroke-opacity="0.68" stroke-width="1.1"/><text x="39" y="36" text-anchor="middle" fill="#FFC66D" font-family="monospace" font-size="12" font-weight="700">03</text><text x="72" y="37" fill="#ECF8F6" font-family="Arial,Helvetica,sans-serif" font-size="16.5" font-weight="800">DEVCART TODAY</text><line x1="18" y1="60" x2="420" y2="60" stroke="#1D454A" stroke-width="1"/><rect x="18" y="59.2" width="44" height="1.6" rx="0.8" fill="#FFC66D" opacity="0.75"><animate attributeName="x" values="18;376;18" dur="7.6s" begin="-2.8s" repeatCount="indefinite"/></rect><text x="18" y="88" fill="#DCF3EF" font-family="Arial,Helvetica,sans-serif" font-size="13.8">Technology news and publishing</text><text x="18" y="110" fill="#A4C1BE" font-family="Arial,Helvetica,sans-serif" font-size="13.8">with an automated content workflow.</text><text x="18" y="139" fill="#FFC66D" font-family="monospace" font-size="12" font-weight="700">devcarttoday.com</text><g transform="translate(406 135)"><circle r="4" fill="#FFC66D" opacity="0.85"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="-2.8s" repeatCount="indefinite"/></circle><text x="0" y="-22" text-anchor="middle" fill="#FFC66D" font-family="Arial,sans-serif" font-size="14" opacity="0.7"><animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0" dur="3.0s" begin="-2.8s" repeatCount="indefinite"/>↗</text></g></g><g transform="translate(514 326)"><clipPath id="pr3"><rect width="438" height="158" rx="18"/></clipPath><g clip-path="url(#pr3)"><rect x="-220" y="-40" width="160" height="238" fill="url(#sheenGrad)" transform="skewX(-22)"><animate attributeName="x" values="-240;678;678" keyTimes="0;0.34;1" dur="9.5s" begin="-4.20s" repeatCount="indefinite"/></rect></g><rect width="438" height="158" rx="18" fill="url(#cardGrad)" stroke="#1D454A" stroke-width="1.2"><animate attributeName="stroke" values="#1D454A;#75B7FF;#1D454A" keyTimes="0;0.18;0.58" dur="7.5s" begin="-4.2s" repeatCount="indefinite"/></rect><g clip-path="url(#pr3)"><rect x="-130" y="0" width="130" height="2.2" rx="1.1" fill="#75B7FF" opacity="0.9"><animate attributeName="x" values="-130;458" dur="6.8s" begin="-4.20s" repeatCount="indefinite"/></rect></g><rect x="18" y="16" width="42" height="30" rx="10" fill="#75B7FF" fill-opacity="0.14" stroke="#75B7FF" stroke-opacity="0.68" stroke-width="1.1"/><text x="39" y="36" text-anchor="middle" fill="#75B7FF" font-family="monospace" font-size="12" font-weight="700">04</text><text x="72" y="37" fill="#ECF8F6" font-family="Arial,Helvetica,sans-serif" font-size="16.5" font-weight="800">BOLSTACK</text><line x1="18" y1="60" x2="420" y2="60" stroke="#1D454A" stroke-width="1"/><rect x="18" y="59.2" width="44" height="1.6" rx="0.8" fill="#75B7FF" opacity="0.75"><animate attributeName="x" values="18;376;18" dur="7.6s" begin="-4.2s" repeatCount="indefinite"/></rect><text x="18" y="88" fill="#DCF3EF" font-family="Arial,Helvetica,sans-serif" font-size="13.8">Developer-focused AI tooling</text><text x="18" y="110" fill="#A4C1BE" font-family="Arial,Helvetica,sans-serif" font-size="13.8">and API platform experiments.</text><text x="18" y="139" fill="#75B7FF" font-family="monospace" font-size="12" font-weight="700">bolstack.com</text><g transform="translate(406 135)"><circle r="4" fill="#75B7FF" opacity="0.85"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="-4.2s" repeatCount="indefinite"/></circle><text x="0" y="-22" text-anchor="middle" fill="#75B7FF" font-family="Arial,sans-serif" font-size="14" opacity="0.7"><animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0" dur="3.0s" begin="-4.2s" repeatCount="indefinite"/>↗</text></g></g><g transform="translate(48 506)"><clipPath id="pr4"><rect width="438" height="158" rx="18"/></clipPath><g clip-path="url(#pr4)"><rect x="-220" y="-40" width="160" height="238" fill="url(#sheenGrad)" transform="skewX(-22)"><animate attributeName="x" values="-240;678;678" keyTimes="0;0.34;1" dur="9.5s" begin="-5.60s" repeatCount="indefinite"/></rect></g><rect width="438" height="158" rx="18" fill="url(#cardGrad)" stroke="#1D454A" stroke-width="1.2"><animate attributeName="stroke" values="#1D454A;#42E3C1;#1D454A" keyTimes="0;0.18;0.58" dur="7.5s" begin="-5.6s" repeatCount="indefinite"/></rect><g clip-path="url(#pr4)"><rect x="-130" y="0" width="130" height="2.2" rx="1.1" fill="#42E3C1" opacity="0.9"><animate attributeName="x" values="-130;458" dur="6.8s" begin="-5.60s" repeatCount="indefinite"/></rect></g><rect x="18" y="16" width="42" height="30" rx="10" fill="#42E3C1" fill-opacity="0.14" stroke="#42E3C1" stroke-opacity="0.68" stroke-width="1.1"/><text x="39" y="36" text-anchor="middle" fill="#42E3C1" font-family="monospace" font-size="12" font-weight="700">05</text><text x="72" y="37" fill="#ECF8F6" font-family="Arial,Helvetica,sans-serif" font-size="16.5" font-weight="800">RTO TEST ONLINE</text><line x1="18" y1="60" x2="420" y2="60" stroke="#1D454A" stroke-width="1"/><rect x="18" y="59.2" width="44" height="1.6" rx="0.8" fill="#42E3C1" opacity="0.75"><animate attributeName="x" values="18;376;18" dur="7.6s" begin="-5.6s" repeatCount="indefinite"/></rect><text x="18" y="88" fill="#DCF3EF" font-family="Arial,Helvetica,sans-serif" font-size="13.8">RTO learning and test platform</text><text x="18" y="110" fill="#A4C1BE" font-family="Arial,Helvetica,sans-serif" font-size="13.8">built for a client project.</text><text x="18" y="139" fill="#42E3C1" font-family="monospace" font-size="12" font-weight="700">rtotestonline.com</text><g transform="translate(406 135)"><circle r="4" fill="#42E3C1" opacity="0.85"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="-5.6s" repeatCount="indefinite"/></circle><text x="0" y="-22" text-anchor="middle" fill="#42E3C1" font-family="Arial,sans-serif" font-size="14" opacity="0.7"><animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0" dur="3.0s" begin="-5.6s" repeatCount="indefinite"/>↗</text></g></g>
+<g transform="translate(514 506)">
+  <clipPath id="prSum"><rect width="438" height="158" rx="18"/></clipPath>
+  <rect width="438" height="158" rx="18" fill="url(#cardAltGrad)" stroke="#42E3C1" stroke-width="1.3" stroke-dasharray="8 6" opacity="0.75">
+    <animate attributeName="stroke-dashoffset" from="28" to="0" dur="3.0s" repeatCount="indefinite"/>
+  </rect>
+  <g clip-path="url(#prSum)">
+    <circle cx="384" cy="79" r="60" fill="none" stroke="#42E3C1" stroke-width="1.1" stroke-dasharray="5 6" opacity="0.28">
+      <animateTransform attributeName="transform" type="rotate" from="0 384 79" to="360 384 79" dur="20s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="384" cy="79" r="36" fill="none" stroke="#75B7FF" stroke-width="1" opacity="0.25">
+      <animate attributeName="r" values="30;44;30" dur="4.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <circle cx="30" cy="34" r="4" fill="#42E3C1" class="beacon"/>
+  <text x="42" y="38.5" fill="#42E3C1" font-family="monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">ONGOING BUILDS</text>
+  <text x="24" y="77" fill="#DCF3EF" font-family="Arial,Helvetica,sans-serif" font-size="14.5">A mix of client work, personal products</text>
+  <text x="24" y="100" fill="#A4C1BE" font-family="Arial,Helvetica,sans-serif" font-size="14.5">and ongoing developer tools.</text>
+  <text x="24" y="136" fill="#42E3C1" font-family="monospace" font-size="12" font-weight="700" letter-spacing="1.8">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="3.2s" repeatCount="indefinite"/>
+    BUILD · LEARN · IMPROVE
+  </text>
+</g>
 </svg>
